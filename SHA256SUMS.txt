@@ -1,0 +1,2 @@
+7ff027ab4ec31571cf80ef1364101014416d2f66f0df6f9b402a4625fe959f06  MiniStickyAzkaar-Windows-x64-Setup.exe
+ee71a78c04c8ec36a6093b9735bca658c5d756f639732ea3bf1a378eaffe024f  MiniStickyAzkaar-windows-amd64.zip
