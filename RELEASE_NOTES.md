@@ -1,30 +1,30 @@
-# MiniSticky Azkaar v1.0.0-rc.1
+# MiniSticky Azkaar v1.0.0-rc.3
 
-Private Windows x64 release candidate for daily-use feedback.
+**Unsigned private prerelease for invited Windows x64 testers.** Public v1.0 has not been released.
 
-## Download
+## Install or upgrade
 
-Use **MiniStickyAzkaar-Windows-x64-Setup.exe** for the standard install or extract **MiniStickyAzkaar-windows-amd64.zip** in full. Back up existing notes and exit any running copy before switching versions. Both builds are unsigned.
+Download **MiniStickyAzkaar-Windows-x64-Setup.exe** for a per-user install or extract the entire **MiniStickyAzkaar-windows-amd64.zip** for portable use. Both include Python and Qt. Back up existing data and exit the current application from the tray before upgrading. Keep Windows security protections enabled. If blocked, contact the maintainer.
 
-## Changes since the beta
+## Changes for testers
 
-- Holding Ctrl through both clicks opens Edit. Changing modifiers during a counting burst no longer opens it unexpectedly.
-- Package editing keeps history for unchanged phrases. The package editor now hides actions that cannot apply to a package.
-- Oversized notes can be scrolled without changing the count. Partial clicks avoid recalculating the full stack.
-- The app retries failed saves and warns about pending changes. Restore keeps separate safety backups.
-- The Windows installer supports per-user installation. The isolated upgrade and uninstall checks preserved test profiles and backups.
+- Morning, evening, wake-up and bedtime packages now include optional selections and alternate wordings. Restore defaults with confirmation. Right-click for Arabic references, count information and scholarly disagreements.
+- Package position and skip are available on floating notes. Partial clicks count. A skipped entry adds no completion.
+- Salawat starts automatically and repeats 15 minutes after completion. The interval is a preference. Daily Istighfar is manual by default.
+- Existing customized packages and statistics are preserved. Untouched selections move the last two verses of Al-Baqarah to bedtime for nighttime recitation. The evening protection count of three follows a disputed report documented in the Arabic review.
+- The manager minimizes to the taskbar. The Arabic text and Statistics windows fit short displays more comfortably.
 
-## Testing scope
+## Validation and limitations
 
-The Windows 11 test suite passed at 100% and 150% Qt scaling. A two-hour candidate run completed 7,200 clicks and 120 reminder groups. Memory growth slowed but did not completely stop. Real sleep/wake, physical mixed-DPI screens, Windows 10 and actual sign-in behavior still need wider testing.
+Windows 11 testing included 92 regression tests per configuration, two concurrent two-hour Windows runs at 100% and 150%, real reminder timing, disposable installer upgrades from rc.1 and rc.2, and an in-place rc.1 upgrade. Windows 10, mixed-DPI hardware, sign-in, macOS and Ubuntu need further validation. Independent scholarly review is pending. Try the [7–14 day checklist](https://github.com/abdelrahmanabuglala/MiniSticky-Azkaar-Releases/blob/v1.0.0-rc.3/DAILY-USE.md).
 
 ## Verify the download
 
-In PowerShell, run the command for your download from its folder and compare the SHA-256 value with `SHA256SUMS.txt`.
+Compare the result for your download with the attached **SHA256SUMS.txt**.
 
 ```powershell
 Get-FileHash -Algorithm SHA256 .\MiniStickyAzkaar-Windows-x64-Setup.exe
 Get-FileHash -Algorithm SHA256 .\MiniStickyAzkaar-windows-amd64.zip
 ```
 
-[Installation guide](https://github.com/abdelrahmanabuglala/MiniSticky-Azkaar-Releases#readme) · [Third-party notices](https://github.com/abdelrahmanabuglala/MiniSticky-Azkaar-Releases/blob/v1.0.0-rc.1/THIRD_PARTY_NOTICES.md)
+[Installation guide](https://github.com/abdelrahmanabuglala/MiniSticky-Azkaar-Releases#readme) · [Third-party notices and licenses](https://github.com/abdelrahmanabuglala/MiniSticky-Azkaar-Releases/blob/v1.0.0-rc.3/THIRD_PARTY_NOTICES.md) · [Previous rc.1 release](https://github.com/abdelrahmanabuglala/MiniSticky-Azkaar-Releases/releases/tag/v1.0.0-rc.1)

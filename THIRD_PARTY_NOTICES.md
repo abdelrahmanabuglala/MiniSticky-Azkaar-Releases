@@ -1,6 +1,6 @@
 # Third-party software notices
 
-These notices accompany MiniSticky Azkaar 1.0.0-rc.1 for Windows x64. Each component remains subject to its own license. Copyright and contact details in upstream notices belong to their respective rights holders.
+These notices accompany MiniSticky Azkaar 1.0.0-rc.3 for Windows x64. Each component remains subject to its own license. Copyright and contact details in upstream notices belong to their respective rights holders.
 
 ## Qt and Python bindings
 
