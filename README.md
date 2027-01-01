@@ -1,78 +1,114 @@
-# MiniSticky Azkaar
+<p dir="ltr"><a href="README.md">العربية</a> | <a href="README.en.md">English</a></p>
 
-**Private Windows preview · v1.0.0-rc.4 · English and العربية**
+<div dir="rtl" lang="ar">
 
-MiniSticky Azkaar keeps short reminders visible while you work. Click a floating note to count down. The note disappears at zero and returns according to your schedule. Your notes and progress stay on your computer.
+# ميني ستيكي للأذكار | MiniSticky Azkaar
 
-[**Download the Windows release**](https://github.com/abdelrahmanabuglala/MiniSticky-Azkaar-Releases/releases/tag/v1.0.0-rc.4) · [Release notes](RELEASE_NOTES.md) · [Checksums](SHA256SUMS.txt)
+تظهر الأذكار في بطاقات صغيرة تبقى أمامك أثناء العمل. انقر على البطاقة بعد كل تكرار لينقص العدّاد. وعندما يصل إلى الصفر، تختفي البطاقة أو ينتقل التطبيق إلى الذكر التالي في الباقة.
 
-## What's new in RC4
+**نسخة تجريبية خاصة لنظام ويندوز (v1.0.0-rc.4)** · [صفحة الإصدار](https://github.com/abdelrahmanabuglala/MiniSticky-Azkaar-Releases/releases/tag/v1.0.0-rc.4) · [ما الجديد؟](RELEASE_NOTES.md)
 
-| Editable package | Entries | Counter total |
+## التنزيل والتثبيت
+
+تحتاج إلى جهاز يعمل بنظام ويندوز بمعمارية **x64** وحساب مستخدم عادي. جُرّبت النسخة على Windows 11، وما زال التحقق على Windows 10 مطلوبًا. تتضمن الحزمة Python وQt، فلا حاجة إلى تثبيتهما.
+
+سجّل الدخول إلى GitHub بالحساب الذي تلقّى الدعوة. اختر أحد الملفين أدناه أو افتح قسم **Assets** في صفحة الإصدار. أرشيفات **Source code** التلقائية تخص وثائق المستودع.
+
+- **[ملف التثبيت لنظام ويندوز](https://github.com/abdelrahmanabuglala/MiniSticky-Azkaar-Releases/releases/download/v1.0.0-rc.4/MiniStickyAzkaar-Windows-x64-Setup.exe)** هو الخيار الأنسب لمعظم المستخدمين. شغّله بعد التحقق من الملف، واتبع التعليمات، ثم افتح التطبيق من قائمة «ابدأ».
+- **[النسخة المحمولة بصيغة ZIP](https://github.com/abdelrahmanabuglala/MiniSticky-Azkaar-Releases/releases/download/v1.0.0-rc.4/MiniStickyAzkaar-windows-amd64.zip)** تعمل من مجلد دون تثبيت. اختر «استخراج الكل»، ثم شغّل `MiniStickyAzkaar.exe` من المجلد المستخرج. أبقِ جميع الملفات معًا.
+
+**إذا كنت تستخدم إصدارًا سابقًا، اتبع خطوات الترقية أدناه قبل تشغيل النسخة الجديدة.** تستخدم النسختان بيانات حساب ويندوز نفسه افتراضيًا. شغّل نسخة واحدة فقط.
+
+### التحقق من الملف باستخدام SHA-256
+
+نزّل [ملف البصمات](https://github.com/abdelrahmanabuglala/MiniSticky-Azkaar-Releases/releases/download/v1.0.0-rc.4/SHA256SUMS.txt)، وافتح PowerShell في مجلد التنزيل، ثم نفّذ الأمر الموافق للملف الذي نزّلته.
+
+<div dir="ltr">
+
+```powershell
+Get-FileHash -Algorithm SHA256 .\MiniStickyAzkaar-Windows-x64-Setup.exe
+Get-FileHash -Algorithm SHA256 .\MiniStickyAzkaar-windows-amd64.zip
+```
+
+</div>
+
+قارن قيمة **Hash** كاملة بالبصمة المقابلة لاسم الملف في `SHA256SUMS.txt`. لا فرق بين الأحرف الكبيرة والصغيرة. إذا اختلفت القيمتان، فلا تشغّل الملف. أعد تنزيله من صفحة الإصدار وأبلغ المسؤول إن تكرر الاختلاف.
+
+## الترقية والنسخ الاحتياطي والاستعادة
+
+1. في الإصدار الحالي، اختر **نسخ احتياطي** واحفظ النسخة في مكان خاص خارج مجلد التطبيق. احتفظ بها مع ملف تثبيت الإصدار السابق.
+2. اختر **خروج** من قائمة أيقونة التطبيق بجوار الساعة. شغّل ملف التثبيت لتحديث النسخة الحالية، أو استخرج النسخة المحمولة في مجلد جديد.
+3. افتح التطبيق وتفقّد الأذكار الشخصية والإحصاءات والعدّادات والمواعيد والإعدادات. لا تفتح البيانات التي حدّثها RC4 بإصدار أقدم.
+
+تحافظ الترقية من RC1 وRC2 وRC3 على التعديلات الشخصية وسجلّ الإحصاءات والمواعيد وخيارات بدء التشغيل، وتُبقي التذكيرات المعطّلة أو المحذوفة على حالها. تتحدّث الباقات الأصلية التي لم تعدّلها عند خلوّها من تقدّم سابق. ويمكنك إكمال الجلسة الجارية قبل الانتقال إلى الترتيب الجديد. تبقى الباقات المخصّصة والاختيارات القديمة كما حفظتها.
+
+**لاسترجاع بياناتك**، احفظ أولًا نسخة منفصلة من الحالة الحالية، ثم اختر **استعادة** وحدّد نسخة احتياطية موثوقة ومتوافقة. تحقّق من النتائج قبل مواصلة العدّ. أمّا **استعادة الإعدادات الافتراضية للباقة** فتستبدل محتوى الباقة المحددة بعد تأكيدك. استخدمها فقط إذا أردت التخلي عن تعديلات تلك الباقة.
+
+## إعداد الأذكار والتذكيرات
+
+- أنشئ ملاحظة جديدة، واكتب الذكر وحدّد العدد. يمكنك اختيار أيام الأسبوع وعدة مواعيد يومية، أو ضبط فاصل يبدأ من وقت إتمام العدّ فعليًا.
+- اسحب البطاقة لتغيير ترتيبها. انقر بزر الفأرة الأيمن لعرض الخيارات ومصادر الذكر، أو اضغط باستمرار على **Ctrl** وانقر مرتين للتعديل. مرّر لقراءة النصوص الطويلة.
+- من **الباقات**، ابدأ باقة أو أنشئ واحدة خاصة بك. أضف الأذكار واحذفها وغيّر ترتيبها وأعدادها ثم احفظ. عند التخطّي تُحفظ النقرات السابقة دون تسجيل إتمام.
+- خصّص الخط واللون وشفافية العدّاد. اختر العربية أو الإنجليزية والمظهر الفاتح أو الداكن أو الزمرّدي. يُخفي وضع **عدم الإزعاج** البطاقات مؤقتًا.
+- تعرض **الإحصاءات** سجل كل ذكر على حدة. تظهر صفوف الأذكار التي أتممتها مرة على الأقل خلال الفترة المختارة. يمكنك التراجع عن آخر نقرة.
+
+| الباقة | عدد الأذكار | مجموع التكرارات |
 |---|---:|---:|
-| Morning | 28 | 370 |
-| Evening | 26 | 269 |
-| Wake-up | 4 | 4 |
-| Bedtime | 16 | 117 |
+| الصباح | 28 | 370 |
+| المساء | 26 | 269 |
+| الاستيقاظ | 4 | 4 |
+| النوم | 16 | 117 |
+| **المجموع** | **74** | **760** |
 
-The 74 entries and 760 repetitions describe the app defaults. Some counts and timings are organizational choices. Right-click **Zikr details** for Arabic sources, context and caveats. All entries are included. You can edit, move, add, remove or skip a phrase. Skipping keeps your clicks and adds no completion.
+هذه مجاميع الإعدادات الافتراضية للتطبيق. بعض الأعداد والمواعيد اختيارات تنظيمية. راجع تفاصيل الذكر للاطّلاع على المصادر والسياق ومواضع الخلاف.
 
-The separate Salawat note returns 15 minutes after completion by default. Daily Istighfar has an independent manual target of 100. Both have separate histories.
+للصلاة على النبي ﷺ والاستغفار تذكيران مستقلان، لكلٍّ منهما إحصاءاته. افتراضيًا، يظهر تذكير الصلاة على النبي ﷺ عند فتح التطبيق ويعود بعد 15 دقيقة من إتمامه. يمكنك بدء تذكير الاستغفار اليومي يدويًا، وعدّاده الافتراضي 100.
 
-## Schedule daily packages offline
+## بدء التشغيل ومواعيد الباقات
 
-1. Open **Settings → Daily packages**. Without a city, the app uses the local system clock and editable windows of 05:00–12:00 for Morning and 15:00–18:00 for Evening.
-2. Select your country and city, then choose **Calculate locally**. The app uses bundled coordinates and time-zone rules. Morning runs from Fajr to solar noon and Evening from Asr to sunset. Check the next activation, calculation method, Asr shadow factor and offsets against local practice. Estimates use approximate city coordinates. Missing or invalid boundaries fall back to the fixed window. Choose **Fixed times** to use your own times throughout.
-3. Enable **First login** and Windows sign-in startup for Wake-up. A new standard profile registers startup by default. Existing preferences are preserved. An ordinary manual launch does not trigger Wake-up. Bedtime is manual unless enabled, with a default window from 22:00 to midnight.
+يمكنك تفعيل تشغيل التطبيق عند تسجيل الدخول إلى ويندوز أو إيقافه من الإعدادات أو قائمة الأيقونة بجوار الساعة. يُفعّل هذا الخيار افتراضيًا عند إنشاء ملف بيانات عادي جديد، وتبقى تفضيلات المستخدمين الحاليين محفوظة. ولكل ذكر خيار مستقل لإظهاره عند فتح التطبيق.
 
-Each daily package starts at most once per local date. Opening or resuming inside a window catches up a missed start. The end time is excluded. A missed window stays closed. Unfinished active sessions can continue after cutoff. Use **Resume** for hidden sessions. Daily windows take priority over the package's separate reminders. Editing an individual schedule switches to that schedule.
+افتح **الإعدادات** ثم **الباقات اليومية**.
 
-## Choose a download
+- يعتمد التطبيق **الأوقات الثابتة** وفق ساعة الجهاز قبل اختيار مدينة. الفترة الافتراضية للصباح من 05:00 إلى 12:00، وللمساء من 15:00 إلى 18:00. يمكنك تعديلهما.
+- لاستخدام **الحساب المحلي**، اختر البلد والمدينة وطريقة الحساب ومعامل الظل للعصر، واضبط الفروق بالدقائق عند الحاجة. تمتد فترة الصباح من الفجر إلى الظهر، والمساء من العصر إلى غروب الشمس. راجع الموعد التالي وفق التوقيت المحلي للمدينة. إذا تعذّر حساب إحدى الفترتين أو أصبحت غير صالحة، يستخدم التطبيق أوقاتها الثابتة.
+- لباقة **الاستيقاظ**، فعّل خيار أول تسجيل دخول وتشغيل التطبيق مع ويندوز. تبدأ الباقة عند أول تسجيل دخول يشغّل التطبيق في اليوم المحلي. فتحه يدويًا لا يفعّلها.
+- تبدأ باقة **النوم** يدويًا ما لم تفعّل جدولها. فترتها الافتراضية من 22:00 حتى منتصف الليل.
 
-Sign in with the GitHub account that accepted the invitation. Open the release above and expand **Assets**.
+تبدأ كل باقة تلقائيًا مرة واحدة على الأكثر في اليوم المحلي. تشمل الفترة لحظة البداية وتستثني لحظة النهاية. إذا فتحت التطبيق أو استأنفت العمل أثناء الفترة، يُستدرك البدء الفائت. بعد انتهائها لا تبدأ جلسة فائتة، ويمكنك إكمال جلسة بدأت بالفعل. استخدم **استئناف** لمتابعة باقة مخفية. لجدول الباقة اليومي الأولوية، ويمكنك التبديل إلى مواعيد مستقلة بتعديل جدول الباقة نفسها.
 
-| File | Choose this if… |
-| --- | --- |
-| **MiniStickyAzkaar-Windows-x64-Setup.exe** | You want a standard installation and a Start menu shortcut. Recommended for most people. |
-| **MiniStickyAzkaar-windows-amd64.zip** | You prefer to run the app from a folder without installing it. |
-| SHA256SUMS.txt | You want to compare the downloaded files with their recorded hashes. |
+## الخصوصية والعمل دون اتصال
 
-GitHub’s automatic source archives contain the documentation for this page. Choose the Setup file or the portable ZIP to run the app.
+بعد تنزيل الملفات، يعمل التطبيق بالكامل دون إنترنت، بما في ذلك اختيار المدينة وحساب المواعيد وعرض المصادر العربية. لا يحدّد موقعك تلقائيًا ولا يرسل بيانات استخدام أو يبحث عن تحديثات. تبقى البيانات على جهازك. تحتوي النسخة الاحتياطية على سجلّك الخاص. لمشاركة اسم الباقة والنصوص والأعداد فقط، اختر **تصدير الباقة**.
 
-## System requirements
+لتجربة معزولة، افتح PowerShell بجوار الملف التنفيذي للنسخة المحمولة واستخدم مجلدًا جديدًا قابلًا للكتابة.
 
-- Windows x64. Tested on Windows 11. Windows 10 needs further testing. This release includes Windows downloads only. Native macOS and Ubuntu validation is pending.
-- A normal Windows user account. Python and Qt are bundled.
-- Internet access is needed only to download the files. The app works entirely offline, including calculations, city lookup and Arabic references. It has no telemetry, automatic updates or location detection.
+<div dir="ltr">
 
-## Install or upgrade
+```powershell
+.\MiniStickyAzkaar.exe --data-dir .\trial-profile
+```
 
-1. If you already use MiniSticky, save a **Backup** and choose **Exit** from the tray menu.
-2. Download the Setup file. This private candidate is unsigned. Keep Windows security protections enabled. If Windows blocks it, contact the person who invited you.
-3. Run Setup and follow the prompts. Open **MiniSticky Azkaar** from Start.
+</div>
 
-Upgrades from RC1–RC3 preserve preferences, schedules, history, disabled reminders and personal edits. Idle, untouched packages adopt the new defaults. Earlier sessions with progress can finish first. Customized packages and old selections stay as saved. Confirm **Restore defaults** only if you want to replace the selected package's contents. Avoid opening an upgraded profile with an older build.
+يعزل هذا الأمر بيانات التجربة ويعطّل استجابة التطبيق لتسجيل الدخول وتعديل إعداد بدء التشغيل أثناء التجربة.
 
-For the portable edition, use **Extract All** and open `MiniStickyAzkaar.exe` inside the extracted folder. Keep the companion files together. Both editions use the same Windows profile by default. Run one copy at a time.
+## أسئلة شائعة وحلول سريعة
 
-For a separate trial, open PowerShell in the extracted application folder and run `.\MiniStickyAzkaar.exe --data-dir .\trial-profile` using a fresh writable directory. This disables login triggers and startup changes. Check [daily use](DAILY-USE.md) for suggested scenarios.
+**لماذا لا يظهر التذكير؟** تحقّق من وضع عدم الإزعاج، وأيام التذكير والمدينة والموعد التالي. قد تكون الباقة قد بدأت اليوم بالفعل، أو قد تنتظر البطاقة مساحة على الشاشة.
 
-## First steps
+**لماذا يستمر التطبيق بعد إغلاق النافذة؟** يظل عادةً في منطقة الإعلام لتعمل التذكيرات. استخدم الأيقونة لإعادة فتحه أو اختر **خروج** لإيقافه.
 
-- Choose **New note** to enter a phrase and a count. Set daily times, weekdays or a repeat interval measured from completion.
-- Click to count, drag to reorder, and right-click for actions. Hold **Ctrl** through both clicks of a double-click to edit. Scroll when the text extends beyond the note.
-- Open **Packages** to start or edit Morning, Evening, Wake-up or Bedtime azkaar, or make a sequence of your own.
-- Change language, theme, note colors, fonts and counter transparency. Use **Do Not Disturb** to pause visible reminders.
-- Open **Statistics** to see completion history by phrase. Closing the manager normally leaves reminders running in the system tray.
+**ماذا أفعل إذا تعذّر التنزيل أو منع ويندوز التشغيل؟** تأكّد من قبول الدعوة واختيار حساب GitHub الصحيح. هذه النسخة غير موقّعة رقميًا. أبقِ وسائل الحماية مفعّلة وتواصل مع المسؤول إذا استمر المنع.
 
-## Privacy and feedback
+**هل أحتاج إلى إعادة التثبيت إذا بدا أن بياناتي اختفت؟** توقّف عن التعديل وتحقّق من حساب ويندوز ومن استخدام مجلد التجربة. احتفظ بالنسخة الاحتياطية واطلب المساعدة قبل استبدال أي بيانات.
 
-Windows stores local data in `%APPDATA%\MiniStickyAzkaar`. Backups include private history. Use **Export package** to share only a package name, phrases and counts.
+## حدود النسخة وإرسال الملاحظات
 
-Please keep this candidate within the invited group. For a bug report, include your Windows version, display scale, what you tried and what happened. Remove private information from screenshots and keep your backup private.
+قد تتأخر بعض النقرات أثناء الكتابة إلى القرص. زاد استهلاك الذاكرة تحت الضغط، خصوصًا عند تكبير العرض إلى 150%. الحسابات الفلكية تقريبية. ما زال التحقق مطلوبًا لتسجيل الدخول الفعلي والسكون والاستئناف، والشاشات ذات نسب التكبير المختلفة، وجهاز خالٍ من Python، وWindows 10 وmacOS وUbuntu. كما تبقى التجربة اليومية الممتدة والمراجعة الشرعية المستقلة والتوقيع الرقمي واعتماد الإصدار العام قيد الانتظار.
 
-## Review and licenses
+استخدم [قائمة التجربة اليومية](DAILY-USE.md) لمدة 7–14 يومًا. أرسل ملاحظاتك بشكل خاص إلى من دعاك، واذكر إصدار التطبيق وويندوز واللغة ونسبة تكبير الشاشة وخطوات تكرار المشكلة والنتيجة المتوقعة وما حدث فعليًا. أخفِ المعلومات الشخصية في الصور ولا ترسل نسختك الاحتياطية.
 
-This is an unsigned private testing candidate. Public v1.0 approval is pending. The Arabic reports in the download record sources, differences in wording and disputed counts. The evening protection count follows Tirmidhi 3604. Scholarly certification remains outstanding. Please keep the application and the reports within the invited group.
+[إشعارات المكوّنات الخارجية](THIRD_PARTY_NOTICES.md) · [ملفات التراخيص](licenses/)
 
-See [third-party notices](THIRD_PARTY_NOTICES.md) for bundled software credits. See the [license files](licenses/) for the bundled components.
+</div>

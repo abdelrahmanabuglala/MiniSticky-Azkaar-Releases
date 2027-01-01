@@ -1,31 +1,57 @@
-# MiniSticky Azkaar v1.0.0-rc.4
+<div dir="rtl" lang="ar">
 
-**Unsigned private prerelease for invited Windows x64 testers.** Public v1.0 has not been released.
+## ما الجديد في الإصدار التجريبي RC4؟
 
-## Install or upgrade
+نسخة خاصة غير موقّعة لنظام ويندوز بمعمارية **x64**. ما زال الإصدار العام قيد المراجعة.
 
-Download **MiniStickyAzkaar-Windows-x64-Setup.exe** for a per-user install or extract the entire **MiniStickyAzkaar-windows-amd64.zip** for portable use. Both include Python and Qt. Back up existing data and exit the current application from the tray before upgrading. Keep Windows security protections enabled. If blocked, contact the maintainer.
+**[دليل التثبيت بالعربية](https://github.com/abdelrahmanabuglala/MiniSticky-Azkaar-Releases/blob/main/README.md) · [English guide](https://github.com/abdelrahmanabuglala/MiniSticky-Azkaar-Releases/blob/main/README.en.md)**
 
-## Changes for testers
+- تضم باقات الصباح والمساء والاستيقاظ والنوم 74 ذكرًا بمجموع 760 تكرارًا وفق إعدادات التطبيق. يمكنك تعديل الباقات وتخطّي الأذكار ومراجعة المصادر العربية دون اتصال. يظل تذكيرا الاستغفار والصلاة على النبي ﷺ مستقلَّين.
+- من إعدادات الباقات اليومية، اختر أوقاتًا ثابتة أو حدّد مدينتك للحساب المحلي. تمتد فترة الصباح من الفجر إلى الظهر، والمساء من العصر إلى الغروب. يتطلّب تفعيل باقة الاستيقاظ عند أول تسجيل دخول تشغيل التطبيق مع ويندوز. تبدأ باقة النوم يدويًا ما لم تفعّل جدولها.
+- يحفظ التطبيق كل نقرة على القرص قبل متابعة العمل. بلغ وسيط زمن الاستجابة نحو 5.8 ملّي ثانية في تجربتَي التحمّل. وقد تتأخر بعض النقرات عند انشغال القرص.
 
-- Four editable packages include 74 entries with a combined counter target of 760. Arabic evidence and caveats are available offline. Skipping preserves existing clicks. Salawat and Istighfar remain independent.
-- **Settings → Daily packages** offers fixed windows or local calculations using bundled cities and time-zone rules. Select a city for Fajr to solar noon and Asr to sunset. First-login Wake-up depends on Windows startup. Bedtime remains manual by default.
-- Unmodified idle presets migrate automatically. Existing progress, edited packages, schedules, statistics and startup choices are preserved. Keep the old backup for rollback. Avoid opening an upgraded profile in an older version.
-- Each click saves synchronously with compact encoding and atomic replacement. Median click time during eight-hour trials was about 5.8 ms. Occasional disk waits can still delay clicks.
+### التثبيت والترقية
 
-## Validation and limitations
+اختر [ملف التثبيت](https://github.com/abdelrahmanabuglala/MiniSticky-Azkaar-Releases/releases/download/v1.0.0-rc.4/MiniStickyAzkaar-Windows-x64-Setup.exe) أو استخرج [النسخة المحمولة](https://github.com/abdelrahmanabuglala/MiniSticky-Azkaar-Releases/releases/download/v1.0.0-rc.4/MiniStickyAzkaar-windows-amd64.zip) كاملة. تتضمن النسختان Python وQt. تحقّق من بصمة الملف بمقارنتها مع [قائمة SHA-256](https://github.com/abdelrahmanabuglala/MiniSticky-Azkaar-Releases/releases/download/v1.0.0-rc.4/SHA256SUMS.txt). أبقِ وسائل حماية ويندوز مفعّلة.
 
-Windows 11 x64 passed 108 tests per configuration, GUI checks at 100%, 125% and 150%, and upgrades from RC1–RC3. Two eight-hour runs completed count and reload checks. The launcher missed their numeric exit codes. Short repeats passed with exit zero. Memory increased during stress testing, particularly at 150%. Watch for changes during normal use.
+قبل الترقية من RC1 أو RC2 أو RC3، احفظ نسخة احتياطية واختر **خروج** من قائمة الأيقونة بجوار الساعة. تتحدّث الباقات الأصلية غير المعدّلة عند خلوّها من تقدّم سابق. تظل تعديلاتك وتقدّمك وإحصاءاتك ومواعيدك وتفضيلات بدء التشغيل محفوظة. احتفظ بالنسخة الاحتياطية للرجوع إليها، ولا تفتح البيانات المحدّثة بإصدار أقدم.
 
-Physical login and sleep transitions, mixed-DPI displays, a clean host without Python, Windows 10, macOS and Ubuntu still need testing. Solar times are approximate. Independent scholarly review is pending. Try the [7–14 day checklist](https://github.com/abdelrahmanabuglala/MiniSticky-Azkaar-Releases/blob/v1.0.0-rc.4/DAILY-USE.md).
+### نتائج التحقق وما تبقّى
 
-## Verify the download
+نجحت الاختبارات الـ108 في كل إعداد على Windows 11، وشملت الفحوص الواجهة بنسب تكبير 100% و125% و150% والترقية من الإصدارات الثلاثة السابقة. اكتملت تجربتان مدة كل منهما ثماني ساعات، وتحقّقنا من العدّ وإعادة تحميل البيانات. لم تسجّل أداة التشغيل رمز الخروج للتجربتين الطويلتين. انتهت الإعادات القصيرة برمز 0. زاد استهلاك الذاكرة تحت الضغط، خصوصًا عند 150%.
 
-Compare the result for your download with the attached **SHA256SUMS.txt**.
+المواعيد المحسوبة تقريبية. ما زال التحقق مطلوبًا لتسجيل الدخول الفعلي والسكون والاستئناف والشاشات ذات نسب التكبير المختلفة وجهاز خالٍ من Python وWindows 10 وmacOS وUbuntu. ولم تكتمل المراجعة الشرعية المستقلة بعد.
 
-```powershell
-Get-FileHash -Algorithm SHA256 .\MiniStickyAzkaar-Windows-x64-Setup.exe
-Get-FileHash -Algorithm SHA256 .\MiniStickyAzkaar-windows-amd64.zip
-```
+[قائمة التجربة اليومية لمدة 7–14 يومًا](https://github.com/abdelrahmanabuglala/MiniSticky-Azkaar-Releases/blob/main/DAILY-USE.md) · [إشعارات المكوّنات الخارجية](https://github.com/abdelrahmanabuglala/MiniSticky-Azkaar-Releases/blob/main/THIRD_PARTY_NOTICES.md) · [الإصدار السابق](https://github.com/abdelrahmanabuglala/MiniSticky-Azkaar-Releases/releases/tag/v1.0.0-rc.3)
 
-[Installation guide](https://github.com/abdelrahmanabuglala/MiniSticky-Azkaar-Releases#readme) · [Third-party notices and licenses](https://github.com/abdelrahmanabuglala/MiniSticky-Azkaar-Releases/blob/v1.0.0-rc.4/THIRD_PARTY_NOTICES.md) · [Previous rc.3 release](https://github.com/abdelrahmanabuglala/MiniSticky-Azkaar-Releases/releases/tag/v1.0.0-rc.3)
+</div>
+
+---
+
+<div dir="ltr" lang="en">
+
+## What's new in RC4?
+
+This is an unsigned private **Windows x64** prerelease. Public release approval is pending.
+
+**[English installation guide](https://github.com/abdelrahmanabuglala/MiniSticky-Azkaar-Releases/blob/main/README.en.md) · [الدليل العربي](https://github.com/abdelrahmanabuglala/MiniSticky-Azkaar-Releases/blob/main/README.md)**
+
+- Morning, Evening, Wake-up and Bedtime include 74 entries with a total of 760 repetitions under the app defaults. You can edit packages, skip entries and read Arabic references offline. Istighfar and Salawat remain independent.
+- In **Settings → Daily packages**, choose fixed times or select your city for local calculations. Morning runs from Fajr to solar noon and Evening from Asr to sunset. First-login Wake-up requires Windows startup. Bedtime starts manually unless scheduled.
+- Each click saves synchronously to disk. Median click time was about 5.8 ms in both endurance runs. Occasional disk waits can still delay clicks.
+
+### Install or upgrade
+
+Choose [Windows Setup](https://github.com/abdelrahmanabuglala/MiniSticky-Azkaar-Releases/releases/download/v1.0.0-rc.4/MiniStickyAzkaar-Windows-x64-Setup.exe) or extract the entire [portable ZIP](https://github.com/abdelrahmanabuglala/MiniSticky-Azkaar-Releases/releases/download/v1.0.0-rc.4/MiniStickyAzkaar-windows-amd64.zip). Both include Python and Qt. Compare your download with the [SHA-256 manifest](https://github.com/abdelrahmanabuglala/MiniSticky-Azkaar-Releases/releases/download/v1.0.0-rc.4/SHA256SUMS.txt). Keep Windows security protections enabled.
+
+Before upgrading from RC1, RC2 or RC3, make a backup and choose **Exit** from the tray menu. Unmodified factory packages adopt the new defaults when idle and free of prior progress. Personal edits, progress, statistics, schedules and startup choices are preserved. Keep the backup for recovery and avoid opening upgraded data with an older version.
+
+### Validation and remaining checks
+
+All 108 tests passed per configuration on Windows 11. Checks covered the interface at 100%, 125% and 150% scaling and upgrades from all three earlier candidates. Two eight-hour runs completed count and reload checks. The launcher missed both numeric exit codes. Short reruns exited with code 0. Memory use increased under stress, especially at 150%.
+
+Solar times are approximate. Actual login, sleep and resume, mixed-DPI monitors, a clean host without Python, Windows 10, macOS and Ubuntu still need validation. Independent scholarly review is pending.
+
+[7–14 day checklist](https://github.com/abdelrahmanabuglala/MiniSticky-Azkaar-Releases/blob/main/DAILY-USE.md) · [Third-party notices](https://github.com/abdelrahmanabuglala/MiniSticky-Azkaar-Releases/blob/main/THIRD_PARTY_NOTICES.md) · [Previous release](https://github.com/abdelrahmanabuglala/MiniSticky-Azkaar-Releases/releases/tag/v1.0.0-rc.3)
+
+</div>
