@@ -1,4 +1,4 @@
-# MiniSticky Azkaar v1.0.0-rc.3
+# MiniSticky Azkaar v1.0.0-rc.4
 
 **Unsigned private prerelease for invited Windows x64 testers.** Public v1.0 has not been released.
 
@@ -8,15 +8,16 @@ Download **MiniStickyAzkaar-Windows-x64-Setup.exe** for a per-user install or ex
 
 ## Changes for testers
 
-- Morning, evening, wake-up and bedtime packages now include optional selections and alternate wordings. Restore defaults with confirmation. Right-click for Arabic references, count information and scholarly disagreements.
-- Package position and skip are available on floating notes. Partial clicks count. A skipped entry adds no completion.
-- Salawat starts automatically and repeats 15 minutes after completion. The interval is a preference. Daily Istighfar is manual by default.
-- Existing customized packages and statistics are preserved. Untouched selections move the last two verses of Al-Baqarah to bedtime for nighttime recitation. The evening protection count of three follows a disputed report documented in the Arabic review.
-- The manager minimizes to the taskbar. The Arabic text and Statistics windows fit short displays more comfortably.
+- Four editable packages include 74 entries with a combined counter target of 760. Arabic evidence and caveats are available offline. Skipping preserves existing clicks. Salawat and Istighfar remain independent.
+- **Settings → Daily packages** offers fixed windows or local calculations using bundled cities and time-zone rules. Select a city for Fajr to solar noon and Asr to sunset. First-login Wake-up depends on Windows startup. Bedtime remains manual by default.
+- Unmodified idle presets migrate automatically. Existing progress, edited packages, schedules, statistics and startup choices are preserved. Keep the old backup for rollback. Avoid opening an upgraded profile in an older version.
+- Each click saves synchronously with compact encoding and atomic replacement. Median click time during eight-hour trials was about 5.8 ms. Occasional disk waits can still delay clicks.
 
 ## Validation and limitations
 
-Windows 11 testing included 92 regression tests per configuration, two concurrent two-hour Windows runs at 100% and 150%, real reminder timing, disposable installer upgrades from rc.1 and rc.2, and an in-place rc.1 upgrade. Windows 10, mixed-DPI hardware, sign-in, macOS and Ubuntu need further validation. Independent scholarly review is pending. Try the [7–14 day checklist](https://github.com/abdelrahmanabuglala/MiniSticky-Azkaar-Releases/blob/v1.0.0-rc.3/DAILY-USE.md).
+Windows 11 x64 passed 108 tests per configuration, GUI checks at 100%, 125% and 150%, and upgrades from RC1–RC3. Two eight-hour runs completed count and reload checks. The launcher missed their numeric exit codes. Short repeats passed with exit zero. Memory increased during stress testing, particularly at 150%. Watch for changes during normal use.
+
+Physical login and sleep transitions, mixed-DPI displays, a clean host without Python, Windows 10, macOS and Ubuntu still need testing. Solar times are approximate. Independent scholarly review is pending. Try the [7–14 day checklist](https://github.com/abdelrahmanabuglala/MiniSticky-Azkaar-Releases/blob/v1.0.0-rc.4/DAILY-USE.md).
 
 ## Verify the download
 
@@ -27,4 +28,4 @@ Get-FileHash -Algorithm SHA256 .\MiniStickyAzkaar-Windows-x64-Setup.exe
 Get-FileHash -Algorithm SHA256 .\MiniStickyAzkaar-windows-amd64.zip
 ```
 
-[Installation guide](https://github.com/abdelrahmanabuglala/MiniSticky-Azkaar-Releases#readme) · [Third-party notices and licenses](https://github.com/abdelrahmanabuglala/MiniSticky-Azkaar-Releases/blob/v1.0.0-rc.3/THIRD_PARTY_NOTICES.md) · [Previous rc.1 release](https://github.com/abdelrahmanabuglala/MiniSticky-Azkaar-Releases/releases/tag/v1.0.0-rc.1)
+[Installation guide](https://github.com/abdelrahmanabuglala/MiniSticky-Azkaar-Releases#readme) · [Third-party notices and licenses](https://github.com/abdelrahmanabuglala/MiniSticky-Azkaar-Releases/blob/v1.0.0-rc.4/THIRD_PARTY_NOTICES.md) · [Previous rc.3 release](https://github.com/abdelrahmanabuglala/MiniSticky-Azkaar-Releases/releases/tag/v1.0.0-rc.3)

@@ -1,6 +1,6 @@
 # Third-party software notices
 
-These notices accompany MiniSticky Azkaar 1.0.0-rc.3 for Windows x64. Each component remains subject to its own license. Copyright and contact details in upstream notices belong to their respective rights holders.
+These notices accompany MiniSticky Azkaar 1.0.0-rc.4 for Windows x64. Each component remains subject to its own license. Copyright and contact details in upstream notices belong to their respective rights holders.
 
 ## Qt and Python bindings
 
@@ -25,3 +25,9 @@ The libraries are loaded dynamically. Recipients may replace them with compatibl
 | Inno Setup 6.7.4 | [Inno Setup license](licenses/Inno-Setup.txt) |
 
 This repository provides Windows downloads and user documentation. Third-party licenses do not grant a license to the application's own source code.
+
+## Offline cities and time zones
+
+- [GeoNames](https://www.geonames.org/export/) country and city data, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), via geonamescache 3.0.2. Reduced to city identifiers, names, coordinates, country and time zone, grouped by country. No endorsement implied.
+- [IANA time zone database](https://www.iana.org/time-zones) TZif files via Python tzdata 2026.6. Only zones referenced by these cities are included. The wheel license files are retained in cities.zip alongside the data.
+- The calculation uses the [US Naval Observatory solar coordinates](https://aa.usno.navy.mil/faq/sun_approx) and [documented conventions](https://praytimes.org/docs/calculation). No external service or scheduling library is used.
